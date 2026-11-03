@@ -3,6 +3,9 @@ This repository demonstrates a reproducible workflow for imaging mass cytometry 
 
 The project includes data preprocessing, quality control, clustering, batch correction, spatial analysis, and visualization workflows commonly used in high-dimensional single-cell and spatial biology datasets.
 
+## Purpose
+This repository serves as a portfolio project demonstrating reproducible analysis workflows for high-dimensional spatial biology data using R.
+
 ## Analytical components
 - Data import and preprocessing
 - Quality control
@@ -28,8 +31,10 @@ The project includes data preprocessing, quality control, clustering, batch corr
 
 
 ## Repository Structure
-```markdown
-data/      Input datasets and metadata
-scripts/   R analysis scripts
-figures/   Generated figures
-results/   Analysis outputs
+- data/: Input datasets and metadata
+- scripts/: R analysis scripts
+- figures/: Generated figures
+- results/: Analysis outputs
+
+## Status
+Work in progress.
