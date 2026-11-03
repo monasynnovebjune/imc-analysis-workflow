@@ -1,8 +1,8 @@
 ###############################################################################
 # IMC ANALYSIS WORKFLOW
 # Author: Mona Synnove Bjune
-#
 # Script: 02_marker_selection.R
+# Last updated: 2026-11-03
 #
 # Purpose:
 # Select markers for downstream dimensionality reduction and clustering.
