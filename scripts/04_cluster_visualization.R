@@ -25,6 +25,7 @@ library(scuttle)
 library(dittoSeq)
 library(ggplot2)
 library(viridis)
+library(SummarizedExperiment)
 
 #==============================================================================
 # LOAD DATA
@@ -87,6 +88,10 @@ celltype_mean <- aggregateAcrossCells(
   subset.row = rownames(spe)[rowData(spe)$use_channel]
 )
 
+# Development check:
+# Uncomment to inspect available metadata columns
+# print(colnames(colData(celltype_mean)))
+
 saveRDS(
   celltype_mean,
   "results/celltype_mean_clusters.rds"
@@ -103,7 +108,8 @@ p_heatmap <- dittoHeatmap(
   assay = "exprs",
   cluster_cols = FALSE,
   annot.by = c("pg_clusters", "ncells")
-)
+) +
+  ggtitle("Cluster marker expression heatmap")
 
 ggsave(
   "figures/04_cluster_heatmap.png",
