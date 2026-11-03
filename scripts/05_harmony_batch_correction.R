@@ -117,6 +117,12 @@ clusters_harmony <- factor(
 
 spe$pg_clusters_harmony <- clusters_harmony
 
+cat(
+  "Harmony re-clustering completed using k =",
+  k_value,
+  "\n"
+)
+
 #==============================================================================
 # UMAP VISUALIZATION
 #==============================================================================
@@ -159,6 +165,7 @@ print(
 #==============================================================================
 
 metadata(spe)$harmony_k <- k_value
+metadata(spe)$batch_variable <- "patient_id"
 
 saveRDS(
   spe,
