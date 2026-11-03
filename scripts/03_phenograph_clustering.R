@@ -2,7 +2,7 @@
 # IMC ANALYSIS WORKFLOW
 # Author: Mona Synnove Bjune
 # Script: 03_phenograph_clustering.R
-# update
+# Last updated: 2026-11-03
 #
 # Purpose:
 # Perform dimensionality reduction and Phenograph clustering
