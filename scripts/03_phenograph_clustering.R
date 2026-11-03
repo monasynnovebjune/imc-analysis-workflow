@@ -24,6 +24,8 @@ library(SingleCellExperiment)
 library(scater)
 library(Rphenograph)
 library(igraph)
+library(dittoSeq)
+library(ggplot2)
 
 #==============================================================================
 # LOAD DATA
@@ -34,7 +36,7 @@ spe <- readRDS("results/spe_marker_selection.rds")
 cat("=== PHENOGRAPH CLUSTERING ===\n")
 
 #==============================================================================
-# UMAP
+# UMAP DIMENSIONALITY REDUCTION
 #==============================================================================
 
 set.seed(220225)
