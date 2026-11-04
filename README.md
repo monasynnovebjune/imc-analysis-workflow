@@ -18,6 +18,40 @@ This repository serves as a portfolio project demonstrating reproducible analysi
 - Spatial segregation analysis
 - Statistical testing and visualization
 
+## Analytical Workflow
+### 1. Data Import and Quality Control
+- Import Steinbock output files
+- Load metadata
+- Calculate quality control metrics
+- Filter low-quality cells
+- Transform expression values
+
+### 2. Marker Selection
+- Select informative markers
+- Exclude segmentation and DNA channels
+- Prepare data for downstream analysis
+
+### 3. Clustering and Dimensionality Reduction
+- UMAP dimensionality reduction
+- Phenograph clustering
+- Cluster visualization
+- 
+### 4. Batch Correction
+- Harmony integration
+- Assessment of batch effects
+- Re-clustering after correction
+
+### 5. Cell Population Annotation
+- Marker-based cell type identification
+- Cluster annotation
+- Cell type color mapping
+
+### 6. Spatial Analysis
+- Spatial graph construction
+- Cellular neighborhood analysis
+- Neighborhood composition analysis
+- Cell-cell interaction analysis
+
 ## Main R packages
 - SingleCellExperiment
 - SpatialExperiment
@@ -29,6 +63,30 @@ This repository serves as a portfolio project demonstrating reproducible analysi
 - dplyr
 - cytomapper
 
+## Example Research Questions
+The workflow can be adapted to investigate questions such as:
+- Which cellular populations are present within a tissue sample?
+- How can cells be grouped based on shared protein expression profiles?
+- Are there distinct cellular states or phenotypes within a population?
+- How do cell populations differ across samples, conditions, or experimental groups?
+- Can batch effects be removed while preserving biological variation?
+- Which markers best characterize individual cell clusters?
+- Are specific cell types enriched or depleted within particular tissue regions?
+- Do certain cell populations preferentially interact with each other?
+- Are there spatially organized cellular neighborhoods within the tissue?
+- How does tissue architecture contribute to biological or disease-associated processes?
+
+## Transferable Data Science Concepts
+Although developed for spatial single-cell data, the workflow demonstrates several core data science techniques that are broadly applicable across domains.
+
+Examples include:
+- Clustering to identify groups with similar characteristics, analogous to customer segmentation, user profiling, or market segmentation.
+- Dimensionality reduction (UMAP) to visualize high-dimensional datasets, similar to approaches used in recommendation systems, customer analytics, and anomaly detection.
+- Feature selection to identify informative variables prior to modelling.
+- Network and graph analysis to explore relationships between entities, similar to social network analysis and recommendation engines.
+- Batch correction and data harmonization to integrate data collected from multiple sources, platforms, or time points.
+- Pattern discovery and exploratory analysis to identify hidden structures within complex datasets.
+- Data visualization for communicating insights from high-dimensional data.
 
 ## Repository Structure
 - data/: Input datasets and metadata
