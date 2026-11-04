@@ -4,7 +4,7 @@ This repository demonstrates a reproducible workflow for imaging mass cytometry 
 The project includes data preprocessing, quality control, clustering, batch correction, spatial analysis, and visualization workflows commonly used in high-dimensional single-cell and spatial biology datasets.
 
 ## Purpose
-This repository serves as a portfolio project demonstrating reproducible analysis workflows for high-dimensional spatial biology data using R.
+This repository serves as a portfolio project demonstrating reproducible analysis workflows for high-dimensional spatial biology data using R. The workflow combines data preprocessing, clustering, visualization, batch correction, and spatial analysis techniques commonly used in data science and computational biology.
 
 ## Analytical components
 - Data import and preprocessing
@@ -35,7 +35,7 @@ This repository serves as a portfolio project demonstrating reproducible analysi
 - UMAP dimensionality reduction
 - Phenograph clustering
 - Cluster visualization
-- 
+
 ### 4. Batch Correction
 - Harmony integration
 - Assessment of batch effects
@@ -87,6 +87,8 @@ Examples include:
 - Batch correction and data harmonization to integrate data collected from multiple sources, platforms, or time points.
 - Pattern discovery and exploratory analysis to identify hidden structures within complex datasets.
 - Data visualization for communicating insights from high-dimensional data.
+
+Although the examples in this repository are derived from imaging mass cytometry data, the underlying analytical approaches are widely applicable to other domains that involve complex, high-dimensional datasets. Similar methods are used in customer segmentation, marketing analytics, recommendation systems, fraud detection, healthcare analytics, and business intelligence.
 
 ## Repository Structure
 - data/: Input datasets and metadata
