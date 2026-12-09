@@ -102,14 +102,8 @@ This example demonstrates:
 - Batch correction (Harmony)
 - Visualization of high-dimensional data
 
-![01_umap_clusters_before_harmony](01_umap_clusters_before_harmony.png)
-<img width="4032" height="247" alt="image" src="https://github.com/user-attachments/assets/66f666ca-d17d-4caa-a250-03270ee73630" />
 
-
-
-![02_umap_clusters_after_harmony](02_umap_clusters_after_harmony.png)
-<img width="4032" height="258" alt="image" src="https://github.com/user-attachments/assets/d958e3cb-c061-4bfa-a49e-f0d767f47b8b" />
-
+<img width="4032" height="247" alt="image" src="https://github.com/user-attachments/assets/2487b9e8-3934-4eb0-88fe-f66c98fee330" />
 
 ### Cluster Marker Expression Heatmap
 Heatmaps are used to characterize cluster-specific marker expression patterns and support biological interpretation of cell populations.
@@ -120,14 +114,12 @@ This example demonstrates:
 - Pattern recognition
 - High-dimensional data visualization
 
-![03_heatmap_clusters_maxscaled_k30](03_heatmap_clusters_maxscaled_k30.png)
-<img width="4032" height="370" alt="image" src="https://github.com/user-attachments/assets/d41e0aee-17a6-4764-9095-cd6a86237f27" />
+x
 
 ### Cluster Marker Expression Heatmap (Z-score Scaling)
 Z-score scaling highlights relative marker enrichment and depletion across clusters, facilitating comparison of cellular phenotypes.
 
-![04_heatmap_clusters_zscore_k30](04_heatmap_clusters_zscore_k30.png)
-<img width="4032" height="424" alt="image" src="https://github.com/user-attachments/assets/ef5d2c9b-6397-48c4-96a9-ce5838593aec" />
+x
 
 ### Cellular Neighborhood Analysis
 Spatial neighborhood analysis identifies local tissue environments based on the composition of neighboring cells.
@@ -139,8 +131,7 @@ This example demonstrates:
 - Tissue organization analysis
 - Neighborhood composition heatmap
 
-![05_neighborhood_heatmap_by_cell_clusters](05_neighborhood_heatmap_by_cell_clusters.png)
-<img width="4032" height="331" alt="image" src="https://github.com/user-attachments/assets/ecdef8e4-260a-45d1-950c-2e8e2180083a" />
+x
 
 ## Repository Structure
 - data/: Input datasets and metadata
