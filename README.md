@@ -102,8 +102,9 @@ This example demonstrates:
 - Batch correction (Harmony)
 - Visualization of high-dimensional data
 
+![UMAP before Harmony](figures/01_umap_clusters_before_harmony.png)
 
-<img width="4032" height="247" alt="image" src="https://github.com/user-attachments/assets/2487b9e8-3934-4eb0-88fe-f66c98fee330" />
+![UMAP after Harmony](figures/02_umap_clusters_after_harmony.png)
 
 ### Cluster Marker Expression Heatmap
 Heatmaps are used to characterize cluster-specific marker expression patterns and support biological interpretation of cell populations.
@@ -114,12 +115,12 @@ This example demonstrates:
 - Pattern recognition
 - High-dimensional data visualization
 
-x
+![Cluster heatmap max scaled](figures/03_heatmap_clusters_maxscaled_k30.png)
 
 ### Cluster Marker Expression Heatmap (Z-score Scaling)
 Z-score scaling highlights relative marker enrichment and depletion across clusters, facilitating comparison of cellular phenotypes.
 
-x
+![Cluster heatmap z-score](figures/04_heatmap_clusters_zscore_k30.png)
 
 ### Cellular Neighborhood Analysis
 Spatial neighborhood analysis identifies local tissue environments based on the composition of neighboring cells.
@@ -131,7 +132,7 @@ This example demonstrates:
 - Tissue organization analysis
 - Neighborhood composition heatmap
 
-x
+![Neighborhood heatmap](figures/05_neighborhood_heatmap_by_cell_clusters.png)
 
 ## Repository Structure
 - data/: Input datasets and metadata
