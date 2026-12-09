@@ -90,6 +90,50 @@ Examples include:
 
 Although the examples in this repository are derived from imaging mass cytometry data, the underlying analytical approaches are widely applicable to other domains that involve complex, high-dimensional datasets. Similar methods are used in customer segmentation, marketing analytics, recommendation systems, fraud detection, healthcare analytics, and business intelligence.
 
+## Example Outputs
+The figures below illustrate examples of outputs generated throughout the workflow.
+
+### UMAP Clustering Before and After Batch Correction
+Phenograph clustering was performed on high-dimensional single-cell data before and after Harmony batch correction.
+
+This example demonstrates:
+- Dimensionality reduction (UMAP)
+- Clustering (Phenograph)
+- Batch correction (Harmony)
+- Visualization of high-dimensional data
+
+![01_umap_clusters_before_harmony](01_umap_clusters_before_harmony.png)
+
+![02_umap_clusters_after_harmony](02_umap_clusters_after_harmony.png)
+
+### Cluster Marker Expression Heatmap
+Heatmaps are used to characterize cluster-specific marker expression patterns and support biological interpretation of cell populations.
+
+This example demonstrates:
+- Aggregation of single-cell expression data
+- Cluster characterization
+- Pattern recognition
+- High-dimensional data visualization
+
+![03_heatmap_clusters_maxscaled_k30](03_heatmap_clusters_maxscaled_k30.png)
+
+### Cluster Marker Expression Heatmap (Z-score Scaling)
+Z-score scaling highlights relative marker enrichment and depletion across clusters, facilitating comparison of cellular phenotypes.
+
+![04_heatmap_clusters_zscore_k30](04_heatmap_clusters_zscore_k30.png)
+
+### Cellular Neighborhood Analysis
+Spatial neighborhood analysis identifies local tissue environments based on the composition of neighboring cells.
+
+This example demonstrates:
+- Spatial graph construction
+- Neighborhood definition
+- Spatial pattern discovery
+- Tissue organization analysis
+- Neighborhood composition heatmap
+
+![05_neighborhood_heatmap_by_cell_clusters](05_neighborhood_heatmap_by_cell_clusters.png)
+
 ## Repository Structure
 - data/: Input datasets and metadata
 - scripts/: R analysis scripts
